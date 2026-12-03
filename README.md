@@ -40,6 +40,7 @@ Any tool that takes `baseURL` + `apiKey` works — only the base URL and key cha
 
 | Source | Use for | Link |
 | --- | --- | --- |
+| free-llm-api-hub | Dataset providers.json: card_required, free_limits | https://github.com/pacocartones/free-llm-api-hub |
 | awesome-free-llm-apis | OpenAI-compatible base URLs and free models | https://github.com/mnfst/awesome-free-llm-apis |
 | awesome-freellm-apis | Base URLs and free tier per provider | https://github.com/open-free-llm-api/awesome-freellm-apis |
 | DEVKIT AI (YouTube) | Free LLM API walkthroughs and setup | https://www.youtube.com/@DEVKIT-AI |
