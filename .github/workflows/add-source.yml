@@ -1,0 +1,51 @@
+name: Add source row
+
+on:
+  workflow_dispatch:
+    inputs:
+      source:
+        description: Source name
+        required: true
+      use_for:
+        description: What to use it for
+        required: false
+      link:
+        description: URL
+        required: false
+
+permissions:
+  contents: write
+
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Add row to Sources
+        env:
+          SOURCE: ${{ inputs.source }}
+          USE_FOR: ${{ inputs.use_for }}
+          LINK: ${{ inputs.link }}
+        run: |
+          python3 scripts/table_row.py add --table source \
+            --cell "Source=$SOURCE" \
+            --cell "Use for=$USE_FOR" \
+            --cell "Link=$LINK"
+      - name: Configure commit signing
+        env:
+          SSH_SIGNING_KEY: ${{ secrets.SSH_SIGNING_KEY }}
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$SSH_SIGNING_KEY" > ~/.ssh/signing_key
+          chmod 600 ~/.ssh/signing_key
+          git config gpg.format ssh
+          git config user.signingkey ~/.ssh/signing_key
+          git config commit.gpgsign true
+          git config user.name "tpc-pascal"
+          git config user.email "tpcmemory2005@gmail.com"
+      - name: Commit
+        run: |
+          if git diff --quiet; then echo "no change"; exit 0; fi
+          git commit -S -am "chore: add source ${{ inputs.source }}" \
+            --author="pascal-automation-agent[bot] <348848148+pascal-automation-agent[bot]@users.noreply.github.com>"
+          git push
