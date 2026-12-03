@@ -1,0 +1,42 @@
+# pascLLM
+
+Free LLM APIs I actually use — one table to copy base URL and key from.
+
+## Start in 30 seconds
+
+1. Pick a provider below and open its **Get key** link. Most need only an email.
+2. Set the two values it gives you:
+
+```bash
+export BASE_URL="https://api.groq.com/openai/v1"   # from the table
+export API_KEY="gsk_..."                           # from Get key
+```
+
+3. Check the key is alive:
+
+```bash
+curl -s "$BASE_URL/models" -H "Authorization: Bearer $API_KEY" | head -c 300
+```
+
+Any tool that takes `baseURL` + `apiKey` works — only the base URL and key change.
+
+## Setup & services in use
+
+<!-- table:setup -->
+
+| Component | Role | Config / Path | Port |
+| --- | --- | --- | --- |
+
+## BYOK (Bring Your Own Key)
+
+<!-- table:byok -->
+
+| Provider | Base URL | Free tier | Get key |
+| --- | --- | --- | --- |
+
+## Sources
+
+<!-- table:source -->
+
+| Source | Use for | Link |
+| --- | --- | --- |
