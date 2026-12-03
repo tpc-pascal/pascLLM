@@ -33,6 +33,7 @@ Any tool that takes `baseURL` + `apiKey` works — only the base URL and key cha
 
 | Provider | Base URL | Free tier | Get key |
 | --- | --- | --- | --- |
+| GonkaBroker | https://proxy.gonkabroker.com/v1 | Free, 1M/month ~6 RPM | [→](https://gonkabroker.com/?ref=95VCQSUJ) |
 | Plugsky | https://plugsky.com/v1 | Free, 500 req/day | [→](https://plugsky.com/?ref=PLEED6D75C) |
 | Free.ai | https://api.free.ai | Free, 30K tokens/day | [→](https://free.ai/?ref=mxyXf59AY6I) |
 | BlazeAPI | https://api.blazeapi.org/paid/v1 | Free, 200K tokens/day | [→](https://blazeapi.org/signup?ref=LJQHGRYA) |
