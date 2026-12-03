@@ -40,3 +40,4 @@ Any tool that takes `baseURL` + `apiKey` works — only the base URL and key cha
 
 | Source | Use for | Link |
 | --- | --- | --- |
+| DEVKIT AI (YouTube) | Free LLM API walkthroughs and setup | https://www.youtube.com/@DEVKIT-AI |
