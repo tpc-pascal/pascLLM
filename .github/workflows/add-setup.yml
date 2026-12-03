@@ -1,0 +1,56 @@
+name: Add setup row
+
+on:
+  workflow_dispatch:
+    inputs:
+      component:
+        description: Component
+        required: true
+      role:
+        description: Role
+        required: false
+      config:
+        description: Config / Path
+        required: false
+      port:
+        description: Port
+        required: false
+
+permissions:
+  contents: write
+
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Add row to Setup
+        env:
+          COMPONENT: ${{ inputs.component }}
+          ROLE: ${{ inputs.role }}
+          CONFIG: ${{ inputs.config }}
+          PORT: ${{ inputs.port }}
+        run: |
+          python3 scripts/table_row.py add --table setup \
+            --cell "Component=$COMPONENT" \
+            --cell "Role=$ROLE" \
+            --cell "Config / Path=$CONFIG" \
+            --cell "Port=$PORT"
+      - name: Configure commit signing
+        env:
+          SSH_SIGNING_KEY: ${{ secrets.SSH_SIGNING_KEY }}
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$SSH_SIGNING_KEY" > ~/.ssh/signing_key
+          chmod 600 ~/.ssh/signing_key
+          git config gpg.format ssh
+          git config user.signingkey ~/.ssh/signing_key
+          git config commit.gpgsign true
+          git config user.name "tpc-pascal"
+          git config user.email "tpcmemory2005@gmail.com"
+      - name: Commit
+        run: |
+          if git diff --quiet; then echo "no change"; exit 0; fi
+          git commit -S -am "chore: add setup ${{ inputs.component }}" \
+            --author="pascal-automation-agent[bot] <348848148+pascal-automation-agent[bot]@users.noreply.github.com>"
+          git push
