@@ -33,6 +33,7 @@ Any tool that takes `baseURL` + `apiKey` works — only the base URL and key cha
 
 | Provider | Base URL | Free tier | Get key |
 | --- | --- | --- | --- |
+| Plugsky | https://plugsky.com/v1 | Free, 500 req/day | [→](https://plugsky.com/?ref=PLEED6D75C) |
 | Free.ai | https://api.free.ai | Free, 30K tokens/day | [→](https://free.ai/?ref=mxyXf59AY6I) |
 | BlazeAPI | https://api.blazeapi.org/paid/v1 | Free, 200K tokens/day | [→](https://blazeapi.org/signup?ref=LJQHGRYA) |
 | BeatAPI | https://api.beatapi.io/v1 | Free, 1 req/min | [→](https://beatapi.io/sign-up?aff=9c5L) |
