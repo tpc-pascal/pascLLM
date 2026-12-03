@@ -33,6 +33,7 @@ Any tool that takes `baseURL` + `apiKey` works — only the base URL and key cha
 
 | Provider | Base URL | Free tier | Get key |
 | --- | --- | --- | --- |
+| NovitaAI | https://api.novita.ai/openai/v1 | Free, credit-based 60 RPM | [→](https://novita.ai/?ref=zgvjodl&utm_source=affiliate) |
 | CentAI | https://api.cent-ai.dev/v1 | Free, $0 model no daily cap | [→](https://cent-ai.dev/r/2J35XQ) |
 | GonkaBroker | https://proxy.gonkabroker.com/v1 | Free, 1M/month ~6 RPM | [→](https://gonkabroker.com/?ref=95VCQSUJ) |
 | Plugsky | https://plugsky.com/v1 | Free, 500 req/day | [→](https://plugsky.com/?ref=PLEED6D75C) |
