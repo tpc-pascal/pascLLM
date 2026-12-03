@@ -33,6 +33,7 @@ Any tool that takes `baseURL` + `apiKey` works — only the base URL and key cha
 
 | Provider | Base URL | Free tier | Get key |
 | --- | --- | --- | --- |
+| Agnes AI | https://apihub.agnes-ai.com/v1 | Free, free models ~20-30 RPM | [→](https://app.agnes-ai.com/referral/BPIX9M) |
 
 ## Sources
 
