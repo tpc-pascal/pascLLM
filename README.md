@@ -33,6 +33,7 @@ Any tool that takes `baseURL` + `apiKey` works — only the base URL and key cha
 
 | Provider | Base URL | Free tier | Get key |
 | --- | --- | --- | --- |
+| B.AI | https://api.b.ai/v1 | Free, 1M tokens promo | [→](https://chat.b.ai/chat?invite_code=47GVHF) |
 | Api.Airforce | https://api.airforce/v1 | Free, 1 RPM 1K/day | [→](https://api.airforce/signup?ref=fPP4J9oJjnjJJyBM) |
 | Agnes AI | https://apihub.agnes-ai.com/v1 | Free, free models ~20-30 RPM | [→](https://app.agnes-ai.com/referral/BPIX9M) |
 
